@@ -1,10 +1,10 @@
-#spring security
+# spring security #
 
-##简介
+## 简介 ##
 
 程序安全性的两个主要方面是“认证”和”授权“，这两个概念都很好理解。
 
-###认证
+### 认证 ###
 
 Spring Security 支持多种认证模式。这些验证绝大多数都是要么由第三方提供，或由相关的标准组织，如互联网工程任务组开发。另外Spring Security 提供自己的一组认证功能。
 
@@ -43,7 +43,7 @@ Spring Security 支持多种认证模式。这些验证绝大多数都是要么�
 
 (*表示第三方提供)
 
-###授权
+### 授权
 授权方向主要有三种权限：
 
 1. url权限：(authorizing web requests)授权web请求,允许url的跳转
@@ -52,11 +52,11 @@ Spring Security 支持多种认证模式。这些验证绝大多数都是要么�
 
 3. 数据权限：(authorizing access to individual domain object instances)授权可以访问数据域
 
-##配置
+## 配置
 
 可以在application.yml文件中配置信息。
 
-###依赖
+### 依赖
 使用Maven可能会用到以下依赖：
 ```
 <dependency>
@@ -84,7 +84,7 @@ Spring Security 支持多种认证模式。这些验证绝大多数都是要么�
 </dependency>
 ```
 
-###java配置
+### java配置
 
 使用spring security前的一些java配置
 ```
@@ -145,7 +145,7 @@ WebSecurityConfig配置功能：
   - HttpServletRequest.html#login(java.lang.String, java.lang.String)
   - HttpServletRequest.html#logout()
 
-###HttpSecurity
+### HttpSecurity
 在WebSecurityConfig可以添加以下配置：
 ```
 	public void configure(WebSecurity web) throws Exception {
