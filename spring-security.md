@@ -260,7 +260,7 @@ protected void configure(HttpSecurity http) throws Exception {
 </html>
 ```
 controller:
-```
+```HTML
 @Controller
 public class DemoController {
 	@GetMapping("/login")
