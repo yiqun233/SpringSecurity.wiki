@@ -158,7 +158,7 @@ protected void configure(HttpSecurity http) throws Exception {
 13.  允许指定在注销成功时将移除的cookie。	
 14. 允许用户使用HTTP基于验证进行认证	
 15. 禁用CSRF
-16. 相当于等于disable
+16. 开启CSRF，在页面有CSRF隐藏域的配置
 
 登录页login：
 ```
